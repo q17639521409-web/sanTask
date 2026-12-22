@@ -24,10 +24,10 @@ public class PythonOptions
     public string Executable { get; set; } = "python";
 
     /// <summary>_gen_report.py 脚本绝对路径；为空则流水线跳过分析</summary>
-    public string AnalyzeScript { get; set; } = "";
+    public string AnalyzeScript { get; set; } = "C:\\Achong\\M\\Project\\GitHub\\sanTask\\scripts\\python\\_gen_report.py";
 
     /// <summary>单次脚本执行超时（秒）</summary>
-    public int TimeoutSeconds { get; set; } = 120;
+    public int TimeoutSeconds { get; set; } = 140;
 }
 
 /// <summary>
